@@ -2,7 +2,7 @@
 
 A modern, real-time web application for monitoring and managing UiPath Orchestrator processes. Built with React, TypeScript, and the UiPath SDK, this application provides a beautiful, responsive interface for viewing and interacting with your automation processes.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/swati354/process-orchestrator-monitor-4)
 
 ## Features
 
@@ -127,7 +127,7 @@ function MyComponent() {
 
 ### Cloudflare Pages
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/swati354/process-orchestrator-monitor-4)
 
 This project is configured for deployment to Cloudflare Pages.
 
